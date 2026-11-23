@@ -1,6 +1,6 @@
 {
   "title": "WITS 2026 Camera Ready Papers",
-  "paper_count": 114,
+  "paper_count": 113,
   "session_count": 28,
   "sessions": [
     {
@@ -180,12 +180,6 @@
           "title": "When AI Adoption Hides the Experts: Direct and Network-Mediated Effects on Decision Quality",
           "authors": "Eaman Jahani",
           "pdf": "papers/session-2b/297-when-ai-adoption-hides-the-experts-direct-and-network-mediated-effects-on-deci.pdf"
-        },
-        {
-          "submission_id": 300,
-          "title": "Detecting Failures of the Wisdom of Crowds in Human Decision Making",
-          "authors": "Xintong Lu, Wanxue Dong",
-          "pdf": "papers/session-2b/300-detecting-failures-of-the-wisdom-of-crowds-in-human-decision-making.pdf"
         }
       ]
     },
