@@ -1,6 +1,6 @@
 {
   "title": "WITS 2026 Camera Ready Papers",
-  "paper_count": 112,
+  "paper_count": 111,
   "session_count": 28,
   "sessions": [
     {
@@ -372,12 +372,6 @@
           "title": "MUSE: Generating Creative Diffusion-Based Images",
           "authors": "Jingyi Yang, Alexander Tuzhilin",
           "pdf": "papers/session-3d/217-muse-generating-creative-diffusion-based-images.pdf"
-        },
-        {
-          "submission_id": 269,
-          "title": "Multimodal AI Feedback Improves Teaching Quality and Student Engagement Nationwide But Unevenly",
-          "authors": "Yumei He, Xingchen Xu, Jackson Lu, Shuhua Sun",
-          "pdf": "papers/session-3d/269-multimodal-ai-feedback-improves-teaching-quality-and-student-engagement-nation.pdf"
         }
       ]
     },
