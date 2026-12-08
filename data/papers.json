@@ -1,6 +1,6 @@
 {
   "title": "WITS 2026 Camera Ready Papers",
-  "paper_count": 111,
+  "paper_count": 110,
   "session_count": 28,
   "sessions": [
     {
@@ -643,12 +643,6 @@
       "id": "6a",
       "name": "Theory-Driven Measurement & Content Analysis",
       "papers": [
-        {
-          "submission_id": 150,
-          "title": "Toward Reproducible Construct Operationalization: A Metacognitive Human-Agent Partnership for Experimental Manipulation Design",
-          "authors": "Yumei He, Shuhua Sun, Timothy Rupprecht",
-          "pdf": "papers/session-6a/150-toward-reproducible-construct-operationalization-a-metacognitive-human-agent-p.pdf"
-        },
         {
           "submission_id": 192,
           "title": "How You Ask Shapes What You Get: A Theory-Seeded Measurement of Articulation in Advice-Seeking LLM Conversations",
