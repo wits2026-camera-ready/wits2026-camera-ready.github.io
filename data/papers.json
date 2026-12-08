@@ -1,6 +1,6 @@
 {
   "title": "WITS 2026 Camera Ready Papers",
-  "paper_count": 113,
+  "paper_count": 112,
   "session_count": 28,
   "sessions": [
     {
@@ -804,12 +804,6 @@
           "title": "When the Answer Is a Question: AI Socratic Questioning against Online Misinformation",
           "authors": "Junyu Zhang, Zenan Chen",
           "pdf": "papers/session-7b/148-when-the-answer-is-a-question-ai-socratic-questioning-against-online-misinform.pdf"
-        },
-        {
-          "submission_id": 223,
-          "title": "Explaining Deepfake Harm Severity: A Socio-Technical Perspective",
-          "authors": "Aditi Singh, Nargis Pervin",
-          "pdf": "papers/session-7b/223-explaining-deepfake-harm-severity-a-socio-technical-perspective.pdf"
         },
         {
           "submission_id": 311,
