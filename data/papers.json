@@ -464,10 +464,10 @@
       "name": "AI for Operations & Urban Systems",
       "papers": [
         {
-          "submission_id": 20,
-          "title": "When to Wait: Designing a Timing-Aware AI Dispatch Artifact for On-Demand Delivery Platforms",
-          "authors": "Junchi Huang, Ruibin Geng, Chenhao Zhou, Yang Liu, Yixue Zhong",
-          "pdf": "papers/session-4d/020-when-to-wait-designing-a-timing-aware-ai-dispatch-artifact-for-on-demand-deliv.pdf"
+          "submission_id": 231,
+          "title": "Who Is There and Why: Explaining Urban Crowd Anomalies",
+          "authors": "Nidhi Kalani, Arindam Ray, Kaushik Dutta",
+          "pdf": "papers/session-4d/231-who-is-there-and-why-explaining-urban-crowd-anomalies.pdf"
         },
         {
           "submission_id": 35,
@@ -476,16 +476,16 @@
           "pdf": "papers/session-4d/035-structural-causal-model-predictive-control-for-vehicle-to-grid-scheduling-unde.pdf"
         },
         {
+          "submission_id": 20,
+          "title": "When to Wait: Designing a Timing-Aware AI Dispatch Artifact for On-Demand Delivery Platforms",
+          "authors": "Junchi Huang, Ruibin Geng, Chenhao Zhou, Yang Liu, Yixue Zhong",
+          "pdf": "papers/session-4d/020-when-to-wait-designing-a-timing-aware-ai-dispatch-artifact-for-on-demand-deliv.pdf"
+        },
+        {
           "submission_id": 149,
           "title": "Do People Always Comply? Behavioral Response–Aware Optimization of Epidemic Interventions",
           "authors": "Heran Ma, Hongzhe Zhang, Zhepeng (Lionel) Li",
           "pdf": "papers/session-4d/149-do-people-always-comply-behavioral-responseaware-optimization-of-epidemic-inte.pdf"
-        },
-        {
-          "submission_id": 231,
-          "title": "Who Is There and Why: Explaining Urban Crowd Anomalies",
-          "authors": "Nidhi Kalani, Arindam Ray, Kaushik Dutta",
-          "pdf": "papers/session-4d/231-who-is-there-and-why-explaining-urban-crowd-anomalies.pdf"
         }
       ]
     },
