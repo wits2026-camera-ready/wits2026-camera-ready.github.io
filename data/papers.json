@@ -1,6 +1,6 @@
 {
   "title": "WITS 2026 Camera Ready Papers",
-  "paper_count": 110,
+  "paper_count": 112,
   "session_count": 28,
   "sessions": [
     {
@@ -362,6 +362,12 @@
       "name": "GenAI for Collaboration & Creative Content",
       "papers": [
         {
+          "submission_id": 32,
+          "title": "Behavioral Drivers of the Jagged Frontier in Human-AI Collaboration",
+          "authors": "Harang Ju, Sinan Aral",
+          "pdf": "papers/session-3d/032-behavioral-drivers-of-the-jagged-frontier-in-human-ai-collaboration.pdf"
+        },
+        {
           "submission_id": 217,
           "title": "MUSE: Generating Creative Diffusion-Based Images",
           "authors": "Jingyi Yang, Alexander Tuzhilin",
@@ -456,6 +462,12 @@
           "title": "RecShield: Output-Level Attribute Unlearning in Recommender Systems",
           "authors": "Zhihao Zhu, Yi Yang, Yangyang Fan",
           "pdf": "papers/session-4c/015-recshield-output-level-attribute-unlearning-in-recommender-systems.pdf"
+        },
+        {
+          "submission_id": 119,
+          "title": "Strategic Language Optimization in Financial Disclosure: Adversarial Learning for Robust Financial Risk Assessment",
+          "authors": "Hanwen Shi, Kunpeng Zhang",
+          "pdf": "papers/session-4c/119-strategic-language-optimization-in-financial-disclosure-adversarial-learning-f.pdf"
         }
       ]
     },
