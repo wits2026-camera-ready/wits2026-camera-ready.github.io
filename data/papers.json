@@ -359,19 +359,19 @@
     },
     {
       "id": "3d",
-      "name": "GenAI for Learning & Creative Content",
+      "name": "GenAI for Collaboration & Creative Content",
       "papers": [
-        {
-          "submission_id": 84,
-          "title": "Multimodal Cognitive Conflict in Image Generation: From Production Origins to Governance Solution for Multimedia Learning",
-          "authors": "Jie Chen, Yue Guo, Hong Guo, Yalin Wang, Rui Yin",
-          "pdf": "papers/session-3d/084-multimodal-cognitive-conflict-in-image-generation-from-production-origins-to-g.pdf"
-        },
         {
           "submission_id": 217,
           "title": "MUSE: Generating Creative Diffusion-Based Images",
           "authors": "Jingyi Yang, Alexander Tuzhilin",
           "pdf": "papers/session-3d/217-muse-generating-creative-diffusion-based-images.pdf"
+        },
+        {
+          "submission_id": 84,
+          "title": "Multimodal Cognitive Conflict in Image Generation: From Production Origins to Governance Solution for Multimedia Learning",
+          "authors": "Jie Chen, Yue Guo, Hong Guo, Yalin Wang, Rui Yin",
+          "pdf": "papers/session-3d/084-multimodal-cognitive-conflict-in-image-generation-from-production-origins-to-g.pdf"
         }
       ]
     },
@@ -437,7 +437,7 @@
     },
     {
       "id": "4c",
-      "name": "Privacy-Preserving Machine Learning",
+      "name": "Privacy-Preserving and Robust Machine Learning",
       "papers": [
         {
           "submission_id": 9,
@@ -446,16 +446,16 @@
           "pdf": "papers/session-4c/009-differentially-private-distributed-inference-for-multicenter-clinical-studies.pdf"
         },
         {
-          "submission_id": 15,
-          "title": "RecShield: Output-Level Attribute Unlearning in Recommender Systems",
-          "authors": "Zhihao Zhu, Yi Yang, Yangyang Fan",
-          "pdf": "papers/session-4c/015-recshield-output-level-attribute-unlearning-in-recommender-systems.pdf"
-        },
-        {
           "submission_id": 121,
           "title": "Recommending on a Data Diet: Attribution-Based Data Minimization for Privacy-Aware Recommender Systems",
           "authors": "Liben Chen, Gediminas Adomavicius",
           "pdf": "papers/session-4c/121-recommending-on-a-data-diet-attribution-based-data-minimization-for-privacy-aw.pdf"
+        },
+        {
+          "submission_id": 15,
+          "title": "RecShield: Output-Level Attribute Unlearning in Recommender Systems",
+          "authors": "Zhihao Zhu, Yi Yang, Yangyang Fan",
+          "pdf": "papers/session-4c/015-recshield-output-level-attribute-unlearning-in-recommender-systems.pdf"
         }
       ]
     },
@@ -494,12 +494,6 @@
       "name": "Short Papers: Designing Agentic & GenAI Systems",
       "papers": [
         {
-          "submission_id": 16,
-          "title": "Governing Execution Risk in Agentic AI Systems: A Trajectory-Guided Framework for Red Teaming",
-          "authors": "Zhihao Zhu, Yi Yang, Yangyang Fan",
-          "pdf": "papers/session-5a/016-governing-execution-risk-in-agentic-ai-systems-a-trajectory-guided-framework-f.pdf"
-        },
-        {
           "submission_id": 74,
           "title": "Design Principles for Agentic Artificial Intelligence in Healthcare Call Centers",
           "authors": "Matthew Mullarkey, Iris Junglas, Olga Biedova, Matthew Cantonis",
@@ -522,6 +516,12 @@
           "title": "Brittle but Fast, Adaptive but Slow: A Controlled Comparison of RPA and GUI Agents Under Web Interface Change",
           "authors": "Nasim Obeid, Tawfiq Salem",
           "pdf": "papers/session-5a/247-brittle-but-fast-adaptive-but-slow-a-controlled-comparison-of-rpa-and-gui-agen.pdf"
+        },
+        {
+          "submission_id": 16,
+          "title": "Governing Execution Risk in Agentic AI Systems: A Trajectory-Guided Framework for Red Teaming",
+          "authors": "Zhihao Zhu, Yi Yang, Yangyang Fan",
+          "pdf": "papers/session-5a/016-governing-execution-risk-in-agentic-ai-systems-a-trajectory-guided-framework-f.pdf"
         }
       ]
     },
