@@ -13,6 +13,9 @@
   background: var(--canvas);
 }
 
+/* Keep the hidden attribute effective on elements that set their own display. */
+[hidden] { display: none !important; }
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; line-height: 1.5; }
@@ -137,7 +140,7 @@ input:focus, button:focus, a:focus { outline: 3px solid rgba(0, 0, 0, .35); outl
 }
 .session-heading span { grid-column: 2; grid-row: 1 / span 2; color: var(--muted); font-size: .9rem; }
 .paper { display: grid; grid-template-columns: 1fr auto; gap: 1.25rem; align-items: center; padding: 1.15rem 1.5rem; }
-.paper + .paper { border-top: 1px solid #e3e3e3; }
+.paper:not([hidden]) ~ .paper:not([hidden]) { border-top: 1px solid #e3e3e3; }
 .paper h3 { margin: 0; font-size: 1.02rem; line-height: 1.35; }
 .paper p { margin: .35rem 0 0; color: var(--muted); font-size: .94rem; }
 .pdf-link {
